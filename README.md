@@ -4,23 +4,23 @@ I'm a **Full-Stack Web Developer** focused on building scalable web applications
 
 ### 🛠️ Tech Stack
 
-**Frontend**
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![TypeScript](https://shields.io)
-![Angular Material](https://shields.io)
 
-**Backend**
-![.NET](https://shields.io)
-![C#](https://shields.io)
+![Rust](https://img.shields.io/badge/Rust-CE422B?style=for-the-badge&logo=rust&logoColor=white&label=Languages)
+![C#](https://img.shields.io/badge/c%23-512BD4?style=for-the-badge&logo=.net&logoColor=white&label=Languages)
+![TypeScript](https://img.shields.io/badge/Typescript-3178C6?style=for-the-badge&logo=typescript&logoColor=white&label=Languages)
 
-**Databases**
-![PostgreSQL](https://shields.io)
-![MariaDB](https://shields.io)
-![MongoDB](https://shields.io)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white&label=Frontend)
+![Angular Material](https://img.shields.io/badge/Angular%20Material-E90464?style=for-the-badge&logo=angular&logoColor=white&label=Frontend)
 
-**DevOps & Tools**
-![Docker](https://shields.io)
-![Git](https://shields.io)
+![.NET](https://img.shields.io/badge/.net-512BD4?style=for-the-badge&logo=.net&logoColor=white&label=Backend)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white&label=Backend)
+
+![PostgreSQL](https://img.shields.io/badge/postgresql-336791?style=for-the-badge&logo=postgresql&logoColor=white&label=Database)
+![MariaDB](https://img.shields.io/badge/mariaDB-003545?style=for-the-badge&logo=mariaDB&logoColor=white&label=Database)
+![MongoDB](https://img.shields.io/badge/MongoDB-00684A?style=for-the-badge&logo=mongodb&logoColor=white&label=Database)
+
+![Docker](https://img.shields.io/badge/Docker-1D63ED?style=for-the-badge&logo=docker&logoColor=white&label=DevOps%20%26%20Tools)
+![Git](https://img.shields.io/badge/Git-DE4C36?style=for-the-badge&logo=git&logoColor=white&label=DevOps%20%26%20Tools)
 
 ---
 
