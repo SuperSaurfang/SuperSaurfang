@@ -5,7 +5,7 @@ I'm a **Full-Stack Web Developer** focused on building scalable web applications
 ### 🛠️ Tech Stack
 
 **Frontend**
-![Angular](https://shields.io)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![TypeScript](https://shields.io)
 ![Angular Material](https://shields.io)
 
